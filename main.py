@@ -7,10 +7,10 @@ printing it, is the whole job.
 
 import os
 
-# Three clock beats escalate the excuse: at 6:58 a liar, at
-# 7:07 a traitor, at 7:16 buried under the pillow. The clock
-# is clearly the wronged party, which is the joke. One line,
-# 120 characters, inside the 200-character gate.
+# Three clock beats escalate the excuse: 6:58 liar, 7:07
+# traitor, 7:16 buried under the pillow. The clock is the
+# wronged party, which is the joke. One line, 120 characters,
+# inside the 200-character gate.
 ENTRY = 'I did wake you three times: at 6:58 you called me a liar, at 7:07 a traitor, and at 7:16 you buried me under the pillow.'
 
 
